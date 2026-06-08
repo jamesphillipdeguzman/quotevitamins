@@ -17,7 +17,7 @@ Quote Vitamins is a web application that displays inspirational quotes to help u
 - Netlify (Deployment)
 
 ## Project Link
-You can view the live site here: [quotevitamins.netlify.com](https://quotevitamins.netlify.app)
+You can view the live site here: [quotevitamins.netlify.app](https://quotevitamins.netlify.app)
 
 ## License
 This project is for educational purposes.
